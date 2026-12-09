@@ -76,7 +76,6 @@ We don't reinvent wheels now, but we keep our own insight where it matters. Spee
 ### After the deadline: 2027
 
 #### Phase 4 - Swap in components
-- [ ] EthLib backends
 - [ ] ssz-asm (x86)
 - [ ] goldilocks-asm
 - [ ] PQ-ready P2P
@@ -89,8 +88,11 @@ We don't reinvent wheels now, but we keep our own insight where it matters. Spee
 - [ ] Prove the Lean specs match EthLib / the Lean version of the spec (L3)
 
 ### Parallel tracks
-- [ ] Follow updates to the open parts of pq-dc
-- [ ] Coordinate in PQ-CL Breakout / EIP-8453: pq-dc devnet plans, canonical branch, how a new client joins
+[ ] Follow updates to the open parts of pq-dc
+[ ] Coordinate in PQ-CL Breakout / EIP-8453: pq-dc devnet plans, canonical branch, how a new client joins
+[ ] PQ libp2p
+[ ] goldilocks-asm
+[ ] ssz-asm (x86)
 
 ## Component status
 

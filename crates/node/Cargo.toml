@@ -1,0 +1,29 @@
+[package]
+name = "pqdc-node"
+description = "The pq-dc node: fork choice, duties, gossip and sync over the component traits"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+minimal = [
+    "pqdc-types/minimal",
+    "pqdc-state-transition/minimal",
+    "pqdc-fork-choice/minimal",
+    "pqdc-engine/minimal",
+]
+
+[dependencies]
+pqdc-ssz.workspace = true
+pqdc-types.workspace = true
+pqdc-crypto.workspace = true
+pqdc-state-transition.workspace = true
+pqdc-fork-choice.workspace = true
+pqdc-engine = { path = "../engine" }
+pqdc-network = { path = "../network" }
+pqdc-store = { path = "../store" }
+
+[dev-dependencies]
+pqdc-keys = { path = "../keys" }
+pqdc-leanxmss = { path = "../leanxmss" }
+snap = "1"

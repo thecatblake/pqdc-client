@@ -1,0 +1,23 @@
+[package]
+name = "pqdc"
+description = "The pq-dc consensus client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+minimal = ["pqdc-node/minimal", "pqdc-engine/minimal", "pqdc-types/minimal"]
+
+[dependencies]
+pqdc-types.workspace = true
+pqdc-node = { path = "../node" }
+pqdc-engine = { path = "../engine" }
+pqdc-store = { path = "../store" }
+pqdc-p2p = { path = "../p2p" }
+pqdc-network = { path = "../network" }
+pqdc-crypto.workspace = true
+pqdc-state-transition.workspace = true
+pqdc-keys = { path = "../keys" }
+pqdc-leanxmss = { path = "../leanxmss" }
+pqdc-leanvm = { path = "../leanvm" }
+serde_json.workspace = true

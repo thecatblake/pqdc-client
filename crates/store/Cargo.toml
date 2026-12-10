@@ -1,0 +1,9 @@
+[package]
+name = "pqdc-store"
+description = "The node's persistent key-value store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+redb = "5"

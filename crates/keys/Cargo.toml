@@ -1,0 +1,20 @@
+[package]
+name = "pqdc-keys"
+description = "Validator keys: ERC-8517 seed derivation, ERC-8519 keystores, and a leanXMSS signer that never reuses a leaf"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pqdc-crypto.workspace = true
+pqdc-leanxmss = { path = "../leanxmss" }
+pqdc-store = { path = "../store" }
+sha2.workspace = true
+serde_json.workspace = true
+hmac = "0.12"
+pbkdf2 = { version = "0.12", default-features = false }
+scrypt = { version = "0.11", default-features = false }
+aes = "0.8"
+ctr = "0.9"
+unicode-normalization = "0.1"
+getrandom = "0.2"

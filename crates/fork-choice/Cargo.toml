@@ -1,0 +1,15 @@
+[package]
+name = "pqdc-fork-choice"
+description = "The Goldilocks fork choice of pq-dc (EIP-8453)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+minimal = ["pqdc-types/minimal", "pqdc-state-transition/minimal"]
+
+[dependencies]
+pqdc-ssz.workspace = true
+pqdc-types.workspace = true
+pqdc-crypto.workspace = true
+pqdc-state-transition.workspace = true

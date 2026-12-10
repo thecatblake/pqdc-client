@@ -1,0 +1,15 @@
+[package]
+name = "pqdc-ssz"
+description = "SSZ serialization and merkleization, including the progressive types of EIP-7495 and EIP-7916"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+# Hash with ssz-asm: x86-64 assembly proved against Kraken's ISA semantics,
+# with ssz-asm's own portable fallback on other machines.
+asm = ["dep:ssz-asm"]
+
+[dependencies]
+sha2.workspace = true
+ssz-asm = { git = "https://github.com/thecatblake/ssz-asm", rev = "184bddc6d9893b22e84df7e618d02e21f5bfdf9c", optional = true }

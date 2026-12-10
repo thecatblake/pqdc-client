@@ -1,0 +1,9 @@
+[package]
+name = "pqdc-network"
+description = "The Network trait of the client, and an in-memory network for tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pqdc-crypto.workspace = true

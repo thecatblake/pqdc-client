@@ -1,0 +1,25 @@
+[package]
+name = "pqdc-ethlib"
+description = "EthLib (verified Lean primitives) called from Rust over the Lean C ABI"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+# Compile EthLib's Lean sources and link the Lean runtime. Needs an EthLib
+# checkout (`ETHLIB_DIR`, default `../EthLib` next to this repo) and elan.
+# Without it this crate is empty, so the workspace builds with no Lean toolchain.
+link = []
+
+[dependencies]
+pqdc-crypto.workspace = true
+
+[build-dependencies]
+cc = "1"
+
+[dev-dependencies]
+sha2.workspace = true
+
+[[example]]
+name = "sha256_bench"
+required-features = ["link"]

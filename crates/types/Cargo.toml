@@ -1,0 +1,13 @@
+[package]
+name = "pqdc-types"
+description = "pq-dc consensus containers, constants, presets and configuration"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+# Build with the minimal preset instead of mainnet.
+minimal = []
+
+[dependencies]
+pqdc-ssz.workspace = true

@@ -16,7 +16,7 @@ We don't reinvent wheels now, but we keep our own insight where it matters. Spee
 
 - **Rust** for the client body.
 - **EthLib** for cryptography and other primitives wherever possible.
-- **Verity** as the reference for implementation decisions the spec does not cover.
+- **Verity** as a source of inspiration where the spec doesn't cover.
 - **pq-dc** is the spec baseline. When sources disagree: **pq-dc spec > EthLib > Verity**.
 - Components written in Lean-verified assembly **must support x86-64**.
 - **leanVM** is an upstream dependency pinned to a commit. We never vendor or fork it.
@@ -26,8 +26,6 @@ We don't reinvent wheels now, but we keep our own insight where it matters. Spee
 | What | Source | Pinned at |
 |---|---|---|
 | pq-dc spec | `ethereum/consensus-specs`, branch `pq-dc`, `specs/_features/pq/` | `bde2349e` (to confirm) |
-| Fork choice (Goldilocks) | `ethereum/consensus-specs`, branch `decoupled-consensus` | TBD |
-| Formal reference (Lean) | `ethlabs-org/verified-consensus` | TBD |
 | leanVM | `leanEthereum/leanVM` | TBD |
 | EthLib | `ethereum/EthLib` | TBD |
 
